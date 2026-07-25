@@ -1,0 +1,35 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Data files (uncomment if you don't want to commit the raw dataset)
+# *.csv
+# *.zip
+churn data set.zip
+churn_data/
+
+# Model artifacts (uncomment if you don't want to version large model files)
+# *.pkl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Colab
+.colab/
